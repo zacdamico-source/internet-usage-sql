@@ -1,0 +1,19 @@
+speed_rank   entity_name    year_10  year_50  years_10_to_50
+----------  --------------  -------  -------  --------------
+         1  San Marino         1999     2001               2
+         1  South Korea        1999     2001               2
+         3  Canada             1997     2000               3
+         3  Slovakia           2001     2004               3
+         3  Kazakhstan         2008     2011               3
+         6  Norway             1996     2000               4
+         6  Australia          1997     2001               4
+         6  New Zealand        1997     2001               4
+         6  Sweden             1997     2001               4
+         6  Switzerland        1997     2001               4
+         6  Faroe Islands      1998     2002               4
+         6  United Kingdom     1998     2002               4
+         6  Germany            1999     2003               4
+         6  Barbados           2001     2005               4
+         6  Latvia             2002     2006               4
+         6  Djibouti           2013     2017               4
+         6  Cambodia           2014     2018               4

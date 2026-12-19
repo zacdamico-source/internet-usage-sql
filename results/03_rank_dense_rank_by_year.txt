@@ -1,0 +1,21 @@
+year  rnk  dense_rnk      entity_name       share_pct
+----  ---  ---------  --------------------  ---------
+1995    1          1  Finland                    13.9
+1995    2          2  Iceland                    11.2
+1995    3          3  United States               9.2
+2000    1          1  Norway                     52.0
+2000    2          2  Canada                     51.3
+2000    3          3  San Marino                 48.8
+2010    1          1  Iceland                    93.4
+2010    1          1  Norway                     93.4
+2010    3          2  Netherlands                90.7
+2010    4          3  Luxembourg                 90.6
+2020    1          1  United Arab Emirates      100.0
+2020    2          2  Bahrain                    99.7
+2020    2          2  Qatar                      99.7
+2020    4          3  Iceland                    99.5
+2024    1          1  Bahrain                   100.0
+2024    1          1  Saudi Arabia              100.0
+2024    1          1  United Arab Emirates      100.0
+2024    4          2  Denmark                    99.8
+2024    5          3  Kuwait                     99.7

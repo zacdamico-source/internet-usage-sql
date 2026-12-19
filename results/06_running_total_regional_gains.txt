@@ -1,0 +1,30 @@
+                         region                           year  share_pct  pp_gain_this_year  cumulative_pp_since_2004
+--------------------------------------------------------  ----  ---------  -----------------  ------------------------
+East Asia and Pacific (WB)                                2010       34.2                4.7                      19.5
+East Asia and Pacific (WB)                                2015       48.3                2.8                      33.6
+East Asia and Pacific (WB)                                2020       73.9                6.8                      59.2
+East Asia and Pacific (WB)                                2025       88.4                1.8                      73.7
+Europe and Central Asia (WB)                              2010       57.0                4.3                      22.3
+Europe and Central Asia (WB)                              2015       69.9                1.0                      35.2
+Europe and Central Asia (WB)                              2020       83.4                3.1                      48.7
+Europe and Central Asia (WB)                              2025       92.4                1.5                      57.7
+Latin America and Caribbean (WB)                          2010       34.6                3.6                      18.0
+Latin America and Caribbean (WB)                          2015       54.4                5.7                      37.8
+Latin America and Caribbean (WB)                          2020       73.8                6.0                      57.2
+Latin America and Caribbean (WB)                          2025       83.7                2.0                      67.1
+Middle East, North Africa, Afghanistan and Pakistan (WB)  2010       18.3                2.2                      10.0
+Middle East, North Africa, Afghanistan and Pakistan (WB)  2015       31.8                3.1                      23.5
+Middle East, North Africa, Afghanistan and Pakistan (WB)  2020       50.6                4.6                      42.3
+Middle East, North Africa, Afghanistan and Pakistan (WB)  2025       63.7                2.2                      55.4
+North America (WB)                                        2010       72.5                0.6                       4.2
+North America (WB)                                        2015       76.1                1.7                       7.8
+North America (WB)                                        2020       90.5                0.8                      22.2
+North America (WB)                                        2025       95.6                1.2                      27.3
+South Asia (WB)                                           2010        7.1                2.2                       5.0
+South Asia (WB)                                           2015       14.7                1.7                      12.6
+South Asia (WB)                                           2020       42.5               12.8                      40.4
+South Asia (WB)                                           2025       67.8                5.0                      65.7
+Sub-Saharan Africa (WB)                                   2010        6.0                1.7                       4.0
+Sub-Saharan Africa (WB)                                   2015       16.2                2.8                      14.2
+Sub-Saharan Africa (WB)                                   2020       26.7                2.3                      24.7
+Sub-Saharan Africa (WB)                                   2025       35.7                2.1                      33.7

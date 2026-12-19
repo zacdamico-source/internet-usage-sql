@@ -1,0 +1,12 @@
+      entity_name         latest_year  share_pct
+------------------------  -----------  ---------
+South Sudan                      2019        6.7
+Burundi                          2024        8.6
+Uganda                           2024        8.9
+Chad                             2024       12.6
+Central African Republic         2024       13.8
+Eritrea                          2020       14.3
+Niger                            2024       15.6
+Afghanistan                      2024       16.1
+Zambia                           2024       17.1
+Yemen                            2019       17.5
